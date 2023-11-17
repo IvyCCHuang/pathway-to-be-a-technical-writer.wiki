@@ -1,4 +1,5 @@
-_Notes: This guide is written for liberal arts students/professionals, who seek to transition into the TW field. Science students/professionals may find it basic on the technical level._
+_Notes: This guide is written for liberal arts (LA) students/professionals, who seek to transition into the TW field._ 
+_Science students/professionals may find it basic on the technical level._
 
 # Table of Contents
 1. [Essential Concepts](#Essential-Concepts)
