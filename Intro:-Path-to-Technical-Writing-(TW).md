@@ -1,24 +1,49 @@
-_Notes: This guide is written for liberal arts (LA) students/professionals, who seek to transition into the TW field._ 
-_Science students/professionals may find it basic on the technical level._
+_Notes: This guide is written for liberal arts (LA) students/professionals seeking to transition into the TW field._ 
+_Students/professionals in science fields may find it basic on the technical level._
 
+<!-- 目录，内容基本完善后再补充 -->
 # Table of Contents
 1. [Essential Concepts](#Essential-Concepts)
 2. [Essential Tools](#Essential-Concepts)
 3. [Tips for Career](#Tips-for-Career)
 
 # Essential Concepts
-- DITA (Darwin Information Typing Architecture)
+It is always hard for a novice or an amateur to master the fundamental concepts of an entirely new field. Here is a list to check whether you have mastered these concepts in TW. If not, do fact-check as much as possible. 
+- [ ] DITA (Darwin Information Typing Architecture)
+- [ ] markup language
+- [ ] LML (lightweight markup language)
 
-#Markup Languages
+# Markup Languages
 ### Markdown
+This is an LML to master easily, especially for novices like me. 
+For your convenience, any code on this page is written in Markdown. 
+- [x] headers
+- [x] **bold**/_italic_/~strikethrough~ Text
+- [x] numbered list/unordered list
+- [x] quote
+- [x] code
+- [x] checkbox
+- [x] toggle list
+- [x] table
+- [x] links
+- [x] pictures
+- [x] videos
+
+Go to []() for further instructions. 
+
+---
+
 ### AsciiDoc
 ### reST (reStructuredText)
 
 
-# Essential Tools(Easy to Learn!)
+# Essential Tools
+_Notes: Have an overview of common tools on TW, and choose the easiest one you prefer or the one your (target) company is using._
 ## Text Editing
 _table inserted_
-
+| Markup Languages | Tools | forms | features轻重 |
+| --- | --- | --- | --- |
+| Markdown | 
 
 ### Github Wiki
 ### Sphinx
@@ -32,12 +57,18 @@ _table inserted_
 
 ## Video Clipping
 
-
+# Online Resources
+## Books
+## Courses
+## Blogs
+## Podcasts
 
 # Tips for Career
 
 ## Industries
 
 ## Preparation & Resume
+### Hard Skills
+### Soft Skills
 
 ## Interviews
