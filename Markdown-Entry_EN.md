@@ -23,20 +23,43 @@ Output:
   #### Header 4
 
 ***
-# Bold/Italic/Underlined/Strikethrough Text: `**` `_` `<u> </u>` `~`
+# Text Styles
+
+## 1. Bold: `**`
 
 ```markdown
-**bold**  
-_italic_  
-<u>underline</u>  
-~strikethrough~  
-<u>**_~bold, italic, and underlined~_**</u>  
+**I will become a technical writing engineer.**
 ```
-**bold**  
-_italic_  
-<u>underline</u>  
-~strikethrough~  
-<u>**_~bold, italic, and underlined~_**</u>  
+**I will become a technical writing engineer.**  
+
+## 2. Italic: `_`
+
+```markdown
+_I will become a technical writing engineer._  
+```
+_I will become a technical writing engineer._  
+
+## 3. Underlined: `<u> </u>`
+
+```markdown
+<u>I will become a technical writing engineer.</u>  
+```
+<u>I will become a technical writing engineer.</u>  
+
+## 4. Strikethrough: `~`
+
+```markdown
+~I will not become a technical writing engineer.~  
+```
+~I will not become a technical writing engineer.~  
+
+## 5. Change Colors
+<span style="color:blue">This is **blue** text.</span>
+
+## 6. Change Fonts
+
+## 7. Change Size
+
 
 ***
 
