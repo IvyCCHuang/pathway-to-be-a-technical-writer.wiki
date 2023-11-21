@@ -1,28 +1,31 @@
 # Table of Contents
+1. [](#)
+
+```markdown
+
+```
 
 ***
 
 # Headers: `# `
-<details>
-  <summary>Click to see the effect: </summary>
 
-  # Header 1
-  ## Header 2
-  ### Header 3
-  #### Header 4
-
-</details>
-
-```
+Input: 
+```markdown
 # Header 1
 ## Header 2
 ### Header 3
 #### Header 4
 ```
+Output: 
+  # Header 1
+  ## Header 2
+  ### Header 3
+  #### Header 4
 
+***
 # Bold/Italic/Underlined/Strikethrough Text: `**` `_` `<u> </u>` `~`
 
-```
+```markdown
 **bold**  
 _italic_  
 <u>underline</u>  
@@ -34,64 +37,85 @@ _italic_
 <u>underline</u>  
 ~strikethrough~  
 <u>**_~bold, italic, and underlined~_**</u>  
+
+***
 
 # Unseen Notes: `<!-- -->`
 
-```
+```markdown
 <!-- I have typed this sentence, but you cannot see it without this code block! -->
 ```
 <!-- I have typed this sentence, but you cannot see it! -->
+
+_Notes: On this page, I will use `<!-- -->` to mark some reminders or tips within code blocks._
+***
 
 # Lists
 
 ## 1. Bullted/Unordered List: `* ` `- ` `+ `
 
-```
+```markdown
 * Topic 1
 * Topic 2
-  * Topic 2.1
-    * Topic 2.1.1
-      * ~Topic 2.1.1.1~
+  * Topic 2.1<!--: Adding 2 spaces or 4 spaces for indentation is fine. -->
+    * Topic 2.1.1<!--: A maximum of 3 hierarchies is recommended; otherwise, the list will look messy. -->
+      * ~Topic 2.1.1.1~<!--: The 4th hierarchy is not recommended.-->
   * Topic 2.2
 - Topic 3
 + Topic 4
 ```
 * Topic 1
 * Topic 2
-  * Topic 2.1
-    * Topic 2.1.1: A maximum of 3 hierarchies is recommended; otherwise, the list will look messy. 
-      * ~Topic 2.1.1.1~: The 4th hierarchy is not recommended. 
+  * Topic 2.1<!--: Adding 2 spaces or 4 spaces for indentation is fine. -->
+    * Topic 2.1.1<!--: A maximum of 3 hierarchies is recommended; otherwise, the list will look messy. -->
+      * ~Topic 2.1.1.1~<!--: The 4th hierarchy is not recommended.-->
   * Topic 2.2
 - Topic 3
 + Topic 4
 
-## 2. Numbered List: `1. `, `2. `...
+***
+## 2. Numbered/Ordered List: `1. `, `2. `...
 
-```
+```markdown
 1. Step 1
-2. Step 2  <!--Notes: There are 2 spaces at the end, and then click "Enter" to the next line.-->  
-  2.1. Step 2.1  
-  2.2. Step 2.2
+2. Step 2
+    1. Step 2.1<!--: Adding 4 spaces is necessary for indentation. -->
+        1. Step 2.1.1<!--: The number will automatically change to "i/ii/iii..." at the 2nd hierarchy, and to "a/b/c..." at the 3rd. -->
+            1. ~Step 2.1.1.1~<!--: The number will remain "a/b/c" since the 3rd hierarchy. -->
+            2. ~Step 2.1.1.2~
+                1. ~Step 2.1.1.2.1~
+                2. ~Step 2.1.1.2.2~
+        2. Step 2.1.2
+    2. Step 2.2
 3. Step 3
 ```
 1. Step 1
-2. Step 2  
-  2.1. Step 2.1  
-  2.2. Step 2.2
+2. Step 2
+    1. Step 2.1<!--: Adding 4 spaces is necessary for indentation. -->
+        1. Step 2.1.1<!--: The number will automatically change to "i/ii/iii..." at the 2nd hierarchy, and to "a/b/c..." at the 3rd. -->
+            1. ~Step 2.1.1.1~<!--: The number will remain "a/b/c" since the 3rd hierarchy. -->
+            2. ~Step 2.1.1.2~
+                1. ~Step 2.1.1.2.1~
+                2. ~Step 2.1.1.2.2~
+        2. Step 2.1.2
+    2. Step 2.2
 3. Step 3
 
+***
 ## 3. Checklist: `- [ ] ` `- [x] `
 
-```
+```markdown
 - [ ] Unchecked
 - [x] Checked
 ```
 - [ ] Unchecked
 - [x] Checked
+
+***
 
 # Quote: `> `
 
-```
+```markdown
 > Stay hungry, stay foolish. —Steve Jobs
 
 > Stay Hungry  <!-- Notes: To quote several lines into one paragraph, add 2 spaces at the end of each sentence. -->
@@ -106,52 +130,63 @@ _italic_
 >
 > —Steve Jobs
 
+***
 
 # Code & Code Block
 
 Input: 
-```
+```markdown
   `code`
+  `` ` ``
 ```
 Output: 
 `code`
+`` ` ``
+
 ***
 
 Input: 
-~~~
-```
+~~~markdown
+```markdown
 Code Block 1
 ```
 ~~~
+
 Output: 
-```
+```markdown
 Code Block 1
 ```
 ***
 
 Input: 
-```
-~~~
+```markdown
+~~~markdown
 Code Block 2 
 ~~~
 ```
-Output: It means typing"`" three times produces the same effect as typing "~" thrice.
-~~~
+
+Output: It means typing `` ` `` three times produces the same effect as typing `~` thrice.
+~~~markdown
 Code Block 2
 ~~~
 
-# Keyboard Text: `<kbd> </kbd>`
+***
 
-```
+# Keyboard: `<kbd> </kbd>`
+
+```markdown
 Copy: <kbd>Ctrl</kbd> + <kbd>C</kbd>  
 Paste: <kbd>Ctrl</kbd> + <kbd>V</kbd>  
 Select All: <kbd>Ctrl</kbd> + <kbd>A</kbd>
 ```
+
 Copy: <kbd>Ctrl</kbd> + <kbd>C</kbd>  
 Paste: <kbd>Ctrl</kbd> + <kbd>V</kbd>  
 Select All: <kbd>Ctrl</kbd> + <kbd>A</kbd>
 
-# Toggle List: use `<details>` `<summary> </summary>` `</details>`
+***
+
+# Toggle List: `<details>` `<summary> </summary>` `</details>`
 
 <details>
   <summary>Daily Checklist</summary>
@@ -175,7 +210,7 @@ Select All: <kbd>Ctrl</kbd> + <kbd>A</kbd>
 
 </details>
 
-```
+```markdown
 <details>
   <summary>Daily Checklist</summary>
 
@@ -221,7 +256,7 @@ _Notes: Always remember to add an blank line after `</summary>` and another one 
   - Go to bed
 </details>
 
-```
+```markdown
 <details>
   <summary>Daily Checklist (FAIL TO RENDER)</summary>
 <!-- Warning: No blank line! -->
@@ -245,11 +280,10 @@ _Notes: Always remember to add an blank line after `</summary>` and another one 
 </details>
 ```
 
-# Table of Contents
-
+***
 # Table
 
-```
+```markdown
 | Name | Age | Nationality | 
 | --- | --- | --- | 
 | Susan | 22 | USA | 
@@ -262,19 +296,19 @@ _Notes: Always remember to add an blank line after `</summary>` and another one 
 | Tony | 21 | UK | 
 | Alex | 25 | USA | 
 
-
+***
 # Links
 
 ## Inline Links
 
-```
+```markdown
 Let's search it on [Google](www.google.com).
 ```
 Let's search it on [Google](www.google.com).
 
 ## Reference Links
 
-```
+```markdown
 Let's go back to [Google][first-link]
 
 [first-link]: www.google.com
@@ -283,27 +317,38 @@ Let's go back to [Google][first-link]
 
 [first-link]: www.google.com
 
-
+***
 # Images
+
 ## Inline Images
 
-```
+```markdown
 ![Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp)
 ```
 ![Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp)
 
 ## Reference Images
 
+```markdown
+![Doctor Who][latest-doc]
+<!-- This blank line is necessary. -->
+[latest-doc]: https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp
 ```
-![Doctor Who](latest-doc)
+![Doctor Who][latest-doc]
 
-[latest-doc]:https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp
-```
-![Doctor Who](latest-doc)
-
-[latest-doc]:https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp
+[latest-doc]: https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp
 
 ## More Modifications
+### Size Adjustment
 
+### Add Caption
+![Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp "DW")
+
+{{< caption >}}The [Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp) contains a multitude of antagonists.{{< /caption >}}
+
+
+***
 # Videos
+
+***
 # Text Styles
