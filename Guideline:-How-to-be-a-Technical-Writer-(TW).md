@@ -1,4 +1,4 @@
-_Notes: This guide is written for liberal arts (LA) students/professionals seeking transition into the TW field._ 
+_Notes: This guide is written for liberal arts (LA) students/professionals seeking transition into the TW field._  
 _If you are already studying or working in science fields, you may find this guideline simple and basic._
 
 <!-- 目录，内容基本完善后再补充 -->
