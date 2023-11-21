@@ -4,19 +4,13 @@ _If you are already studying or working in science fields, you may find this gui
 <!-- 目录，内容基本完善后再补充 -->
 # Table of Contents
 1. [Concepts](#Concepts)
-2. [Markup Languages](#Markup-Languages)  
-2.1. [Markdown](#Markdown)  
-2.2. [AsciiDoc](#AsciiDoc)  
-2.3. [reStructuredText](#reStructuredText)
-3. [Tools](#Tools)
-3.1 [Text Editing](#Text-Editing)
-3.2 [Graph Design](#Graph-Design)
-3.3 [Video Editing](#Video-Editing)
-4. [Tips for Career](#Tips-for-Career)
 
 
+***
 # Concepts
+
 It is always hard for a novice or an amateur to master the fundamental concepts of an entirely new field. Here is a list to check whether you have mastered these concepts in TW. If not, do fact-check as much as possible. 
+
 - [ ] DITA (Darwin Information Typing Architecture)
 - [ ] markup language
   - [ ] LML (lightweight markup language)
@@ -67,12 +61,34 @@ _Notes: Have an overview of common tools on TW, and choose the easiest one you p
 <!--table inserted-->
 
 # Online Resources
+
 ## Books
+
 ## Courses
+
+### [Udemy]
+| Status | Courses | Instructors | Ratings | Hours | Students | Levels | 
+| --- | --- | --- | --- | --- | --- | --- | 
+| <ul><li>[x] Learned</li></ul> | [Technical Writing: How to Write Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/learn/lecture/34612736#overview) | [JPDocu School of Technical Writing](https://www.udemy.com/user/jordanstanchev/) | 4.3 | 9.5 | 11546 | Beginner | 
+| <ul><li>[x] Learned</li></ul> | [Technical Writing: How to Write API Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/learn/lecture/34612736#overview) | [JPDocu School of Technical Writing](https://www.udemy.com/user/jordanstanchev/) | 4.5 | 3 | 12609 | Beginner | 
+| <ul><li>[x] Learned</li></ul> | [Technical Writing: How to Write Using DITA XML](https://www.udemy.com/course/technical-writing-how-to-write-using-dita-xml/learn/lecture/28585407#overview) | [JPDocu School of Technical Writing](https://www.udemy.com/user/jordanstanchev/) | 4.5 | 9.5 | 3636 | Intermediate | 
+| <ul><li>[ ] To Learn</li></ul> | [Tech Writers Master Class](https://www.udemy.com/course/tech-writers-master-class/learn/lecture/15848692#overview) | [Janet Underwood](https://www.udemy.com/user/janet-underwood-4/) | 4.3 | 6 | 6529 | All Levels | 
+| <ul><li>[ ] To Learn</li></ul> | [Business Writing & Technical Writing Immersion](https://www.udemy.com/course/business-writing-immersion/learn/lecture/32458386#overview) | [Starweaver Instructor Team](https://www.udemy.com/user/paulsiegel2/) | 4.5 | 4.5 | 36174 | All Levels | 
+
+
+
+### [Coursera]
+
+### [Informagic学院] (Mainly for Chinese TW)
+
+### [SIGMA 科多思] (For Chinese & English TW)
+
 ## Blogs
+
 ## Podcasts
 
-# Tips for Career
+
+# Tips for TW Career
 
 ## Industries
 
