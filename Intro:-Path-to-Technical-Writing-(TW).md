@@ -46,7 +46,7 @@ For your convenience, any code on this page is written in Markdown.
   - [ ] fonts
 - [ ] columns
 
-Go to [Markdown Operations (Easy Even for Novice!)](https://github.com/IvyCCHuang/pathway-to-be-a-technical-writer/wiki/Markdown-Operations-(Easy-Even-for-Novice!)) for further instructions. 
+Go to [Markdown Entry_EN](https://github.com/IvyCCHuang/pathway-to-be-a-technical-writer/wiki/Markdown-Entry_EN) for further instructions. 
 
 ---
 
