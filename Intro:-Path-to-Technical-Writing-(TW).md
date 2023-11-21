@@ -7,14 +7,28 @@ _Science students/professionals may find it basic on the technical level._
 3. [Tips for Career](#Tips-for-Career)
 
 # Essential Concepts
+- DITA (Darwin Information Typing Architecture)
 
-
-# Essential Tools (Easy to Learn!)
-## Text Editing
+#Markup Languages
 ### Markdown
-#### Github Wiki
+### AsciiDoc
+### reST (reStructuredText)
+
+
+# Essential Tools(Easy to Learn!)
+## Text Editing
+_table inserted_
+
+
+### Github Wiki
+### Sphinx
+### GitBook
+### Typora
+
 
 ## Graph Design
+### Diagram
+### Canva
 
 ## Video Clipping
 
