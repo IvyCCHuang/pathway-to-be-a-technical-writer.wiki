@@ -10,6 +10,7 @@
 9. [Links](#Links)
 10. [Pictures](#Pictures)
 11. [Videos](#Videos)
+12. [Text Styles](#Text-Styles)
 
 ***
 
@@ -24,3 +25,5 @@
 # 9. Links
 # 10. Pictures
 # 11. Videos
+# 12. Text Styles
+
