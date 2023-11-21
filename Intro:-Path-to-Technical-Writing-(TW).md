@@ -15,7 +15,10 @@ _Students/professionals in science fields may find it basic on the technical lev
 It is always hard for a novice or an amateur to master the fundamental concepts of an entirely new field. Here is a list to check whether you have mastered these concepts in TW. If not, do fact-check as much as possible. 
 - [ ] DITA (Darwin Information Typing Architecture)
 - [ ] markup language
-- [ ] LML (lightweight markup language)
+  - [ ] LML (lightweight markup language)
+  - [ ] XML (Extensible Markup Language)
+  - [ ] HTML (HyperText Markup Language)
+- [ ] CSS (Cascading Style Sheets)
 
 # Markup Languages
 ### Markdown
@@ -33,7 +36,11 @@ For your convenience, any code on this page is written in Markdown.
 - [x] links
 - [x] pictures
 - [x] videos
-- [x] text styles
+- [ ] text styles
+  - [ ] colors
+  - [ ] size
+  - [ ] fonts
+- [ ] columns
 
 Go to [Markdown Operations (Easy Even for Novice!)](https://github.com/IvyCCHuang/pathway-to-be-a-technical-writer/wiki/Markdown-Operations-(Easy-Even-for-Novice!)) for further instructions. 
 
