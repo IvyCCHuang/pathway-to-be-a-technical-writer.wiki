@@ -7,7 +7,7 @@
 
 ***
 
-# Headers: `# `
+# Headers `# `
 
 Input: 
 ```markdown
@@ -25,45 +25,50 @@ Output:
 ***
 # Text Styles
 
-## 1. Bold: `**`
+## 1. Bold `**`
 
 ```markdown
 **I will become a technical writing engineer.**
 ```
 **I will become a technical writing engineer.**  
 
-## 2. Italic: `_`
+## 2. Italic `_`
 
 ```markdown
 _I will become a technical writing engineer._  
 ```
 _I will become a technical writing engineer._  
 
-## 3. Underlined: `<u> </u>`
+## 3. Underlined `<u> </u>`
 
 ```markdown
 <u>I will become a technical writing engineer.</u>  
 ```
 <u>I will become a technical writing engineer.</u>  
 
-## 4. Strikethrough: `~`
+## 4. Strikethrough `~`
 
 ```markdown
 ~I will not become a technical writing engineer.~  
 ```
 ~I will not become a technical writing engineer.~  
 
-## 5. Change Colors
-<span style="color:blue">This is **blue** text.</span>
+## 5. Colors/Fonts/Size ❌
+Changing text colors/fonts/size is not supported in Markdown. Refer to HTML or CSS. 
 
-## 6. Change Fonts
+## 6. Emojis `:`
+- [Emojipedia](https://emojipedia.org/)
+- [Complete list of GitHub markdown emoji markup](https://gist.github.com/rxaviers/7360908)
 
-## 7. Change Size
-
+```markdown
+I will go to have a haircut :haircut: <!-- After typing `:`, GitHub Markdown will automatically show emojis. -->
+```
+I will go to have a haircut 💇   
+I will go to have a haircut :haircut:
 
 ***
 
-# Unseen Notes: `<!-- -->`
+# Unseen Notes `<!-- -->`
 
 ```markdown
 <!-- I have typed this sentence, but you cannot see it without this code block! -->
@@ -75,7 +80,7 @@ _Notes: On this page, I will use `<!-- -->` to mark some reminders or tips withi
 
 # Lists
 
-## 1. Bullted/Unordered List: `* ` `- ` `+ `
+## 1. Bullted/Unordered List `* ` `- ` `+ `
 
 ```markdown
 * Topic 1
@@ -97,7 +102,7 @@ _Notes: On this page, I will use `<!-- -->` to mark some reminders or tips withi
 + Topic 4
 
 ***
-## 2. Numbered/Ordered List: `1. `, `2. `...
+## 2. Numbered/Ordered List `1. ` `2. `...
 
 ```markdown
 1. Step 1
@@ -125,7 +130,7 @@ _Notes: On this page, I will use `<!-- -->` to mark some reminders or tips withi
 3. Step 3
 
 ***
-## 3. Checklist: `- [ ] ` `- [x] `
+## 3. Checklist `- [ ] ` `- [x] `
 
 ```markdown
 - [ ] Unchecked
@@ -136,7 +141,7 @@ _Notes: On this page, I will use `<!-- -->` to mark some reminders or tips withi
 
 ***
 
-# Quote: `> `
+# Blockquote `> `
 
 ```markdown
 > Stay hungry, stay foolish. —Steve Jobs
@@ -155,7 +160,7 @@ _Notes: On this page, I will use `<!-- -->` to mark some reminders or tips withi
 
 ***
 
-# Code & Code Block
+# Code & Code Block `` ` ``
 
 Input: 
 ```markdown
@@ -209,7 +214,7 @@ Select All: <kbd>Ctrl</kbd> + <kbd>A</kbd>
 
 ***
 
-# Toggle List: `<details>` `<summary> </summary>` `</details>`
+# Collapsible Sections `<details>` `<summary> </summary>` `</details>`
 
 <details>
   <summary>Daily Checklist</summary>
@@ -304,7 +309,7 @@ _Notes: Always remember to add an blank line after `</summary>` and another one 
 ```
 
 ***
-# Table
+# Table `|` `| --- |`
 
 ```markdown
 | Name | Age | Nationality | 
@@ -322,14 +327,14 @@ _Notes: Always remember to add an blank line after `</summary>` and another one 
 ***
 # Links
 
-## Inline Links
+## Inline Links `[ ]()`
 
 ```markdown
 Let's search it on [Google](www.google.com).
 ```
 Let's search it on [Google](www.google.com).
 
-## Reference Links
+## Reference Links `[ ][ ]`
 
 ```markdown
 Let's go back to [Google][first-link]
@@ -343,14 +348,14 @@ Let's go back to [Google][first-link]
 ***
 # Images
 
-## Inline Images
+## Inline Images `![ ]()`
 
 ```markdown
 ![Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp)
 ```
 ![Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp)
 
-## Reference Images
+## Reference Images `![ ][ ]`
 
 ```markdown
 ![Doctor Who][latest-doc]
@@ -361,17 +366,7 @@ Let's go back to [Google][first-link]
 
 [latest-doc]: https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp
 
-## More Modifications
-### Size Adjustment
-
-### Add Caption
-![Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp "DW")
-
-{{< caption >}}The [Doctor Who](https://ychef.files.bbci.co.uk/1600x900/p0g86b5k.webp) contains a multitude of antagonists.{{< /caption >}}
-
-
 ***
+
 # Videos
 
-***
-# Text Styles
