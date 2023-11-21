@@ -29,7 +29,7 @@ For your convenience, any code on this page is written in Markdown.
 - [x] pictures
 - [x] videos
 
-Go to []() for further instructions. 
+Go to [Markdown Operations (Easy Even for Novice!)](https://github.com/IvyCCHuang/pathway-to-be-a-technical-writer/wiki/Markdown-Operations-(Easy-Even-for-Novice!)) for further instructions. 
 
 ---
 
