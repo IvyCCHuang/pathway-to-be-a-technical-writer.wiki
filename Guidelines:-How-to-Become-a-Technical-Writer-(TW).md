@@ -23,6 +23,8 @@ _If you are already studying or working in science fields, you may find this gui
 
 It is always hard for a novice or an amateur to master the fundamental concepts of an entirely new field. Here is a list to check whether you have mastered these concepts in TW. If not, do fact-check as much as possible. 
 
+Reminder: Listing the following concepts is not for you to memorize their definitions, but to check whether you know their roles in TW. Once you start using a DITA or API tool, you will gain a profound understanding of what they mean. 
+
 * General Concepts
   - [ ] technical writing
   - [ ] technical communication
@@ -37,11 +39,14 @@ It is always hard for a novice or an amateur to master the fundamental concepts 
     - [ ] LML (lightweight markup language)
     - [ ] XML (Extensible Markup Language)
     - [ ] HTML (HyperText Markup Language)
-  - [ ] CSS (Cascading Style Sheets)
   - [ ] API (Application Programming Interface)
+  - [ ] CMS (content management system)
+  - [ ] VCS (version control system)
+  - [ ] CSS (Cascading Style Sheets)
+
 
 # Markup Languages
-### Markdown
+## Markdown
 This is an LML to master easily, especially for novices like me. 
 For your convenience, any code on this page is written in Markdown. 
 
@@ -73,14 +78,14 @@ Go to [Markdown Entry_EN](https://github.com/IvyCCHuang/pathway-to-be-a-technica
 
 ---
 
-### AsciiDoc
+## AsciiDoc
 I have not learned this LML yet. 
-[Asciidoctor Docs](https://docs.asciidoctor.org/)
+- [Asciidoctor Docs](https://docs.asciidoctor.org/)
 
-### reStructuredText
+## reStructuredText
 I have not learned this LML yet. Just attach two documents in case I need them.
-[reStructuredText](https://docutils.sourceforge.io/rst.html)
-[reStructuredText — Sphinx documentation](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html)
+- [reStructuredText](https://docutils.sourceforge.io/rst.html)
+- [reStructuredText — Sphinx documentation](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html)
 
 # Tools
 _Notes: Have an overview of common tools on TW, and choose the easiest one you prefer or the one your (target) company is using._
@@ -99,7 +104,7 @@ _Notes: Have an overview of common tools on TW, and choose the easiest one you p
 
 ## Books
 
-Technical Writing
+**Technical Writing**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | Developing Quality Technical Information | Hargis, Gretchen, Michelle Carey, Ann Kilty Hernandez, Polly Hughes, Deirdre Longo, Shannon Rouiller & Elizabeth Wilde | 520 | [PDF](https://drive.google.com/file/d/1cbhLsAZwqxH--y3guCSuKEnsqQTft39j/view?usp=drive_link) | 2nd ed. | 2008 | IBM Press | 
@@ -114,7 +119,7 @@ Technical Writing
 | <ul><li>[ ] Read</li></ul> | The Scientist's Guide to Writing: How to Write More Easily and Effectively Throughout your Scientific Career | Heard, Stephen B.  | 317 | [PDF](https://drive.google.com/file/d/1I4eZhj7dgZVAln2GnRHyK7sB1-cTildQ/view?usp=drive_link) |  | 2016 | Princeton University Press | 
 | <ul><li>[ ] Read</li></ul> | Modern Technical Writing: An Introduction to Software Documentation | Etter, Andrew  | 83 | [PDF](https://drive.google.com/file/d/1KnQMTPZV54tUm7ZrPnXAofm_eGejINQ4/view?usp=drive_link) |  | 2016 |  | 
 
-Technical Communication
+**Technical Communication**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | A Strategic Guide to Technical Communication | Graves, Heather  & Roger Graves | 328 | [PDF](https://drive.google.com/file/d/1BssU-ghrETUr83-3jd8OdxzCU74HPXVS/view?usp=drive_link) | 2nd ed. | 2012 | Broadview Press | 
@@ -123,14 +128,14 @@ Technical Communication
 | <ul><li>[ ] Read</li></ul> | Technical  Communication: A Reader-Centered Approach | Anderson, Paul V.  | 459 | [PDF](https://drive.google.com/file/d/1b0yoj5rp7YPRr2zSnvdgvlDGkSP7Dd7d/view?usp=drive_link) | 9th ed. | 2018 | Cengage Learning | 
 | <ul><li>[ ] Read</li></ul> | The Essentials of Technical Communication | Tebeaux, Elizabeth & Sam Dragga | 390 | [PDF](https://drive.google.com/file/d/1ZSCtRfmeOJIS_9sfv-wQYqDorVNHKe8E/view?usp=drive_link) | 5th ed. | 2021 | Oxford University Press | 
 
-Style Guides
+**Style Guides**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | Microsoft Manual of Style for Technical Publications  | Spilker, Kim  | 463 | [PDF](https://drive.google.com/file/d/1IvDv96-TIfPMoWB3M8HXxQKkqgWxB3Tl/view?usp=drive_link) | 4th ed. | 2012 | Microsoft Corporation | 
 | <ul><li>[ ] Read</li></ul> | Read Me First!: A Style Guide for the Computer Industry | Sun Technical Publications | 381 | [PDF](https://drive.google.com/file/d/1l-cJoDjPTfxw0BZioIzS06YmlYHYa7aM/view?usp=drive_link) | 2nd ed. | 2003 | Prentice Hall PTR | 
 | <ul><li>[ ] Read</li></ul> | The IBM Style Guide: Conventions for Writers and Editors | DeRespinis, Francis, Peter Hayward, Jana Jenkins, Amy Laird, Leslie McDonald & Eric Radzinski | 416 | [PDF](https://drive.google.com/file/d/1ngOKMRd1M7G26qid6pxzwnaNePuBc5Mo/view?usp=drive_link) |  | 2012 | International Business Machines Corporation | 
 
-Structured Writing
+**Structured Writing**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | DITA Best Practices: A Roadmap for Writing, Editing, and Architecting in DITA | Bellamy, Laura, Michelle Carey & Jenifer Schlotfeldt | 267 | [PDF](https://drive.google.com/file/d/19N9KzP990-A6vq9oNBNCPPuPBiJWSVS5/view?usp=drive_link) |  | 2012 | International Business Machines Corporation | 
@@ -138,31 +143,31 @@ Structured Writing
 | <ul><li>[ ] Read</li></ul> | Every Page is Page One: Topic-based Writing for Technical Communication and the Web | Baker, Mark  | 292 | [PDF](https://drive.google.com/file/d/1pvXu2yONymWcRnqa3RIUiTk7ss1E9lg3/view?usp=drive_link) | 1st ed. | 2013 | XML Press | 
 | <ul><li>[ ] Read</li></ul> | 《结构化的技术写作与内容管理》 | 刘阳 | 312 | [PDF](https://drive.google.com/file/d/1L3c_njzNHyxq8Q9zMjqt3gSwFAnPYm8j/view?usp=drive_link) |  | 2016 | 同济大学出版社 | 
 
-Technical Translation
+**Technical Translation**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | Technical Translation: Usability Strategies for Translating Technical Documentation | Byrne, Jody | 292 | [PDF](https://drive.google.com/file/d/1S1z7mIFILW9SfwIDgO0EunIAR23Vgotr/view?usp=drive_link) |  | 2006 | Springer | 
 
-Content Management
+**Content Management**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | Information Development: Managing Your Documentation Projects, Portfolio, and People | Hackos, JoAnn T.  | 650 | [PDF](https://drive.google.com/file/d/18kRWrZuAOKAstI4rYiV7LrVXWjzjxUy0/view?usp=drive_link) |  | 2007 | Wiley Publishing | 
 | <ul><li>[ ] Read</li></ul> | Managing Enterprise Content: A Unified Content Strategy | Rockley, Ann & Charles Cooper | 388 | [PDF](https://drive.google.com/file/d/1f3NoToatVkH_Y4-SgqTr5Wy6MTXQrNVe/view?usp=drive_link) | 2nd ed. | 2012 | New Riders | 
 
-User Experience (UX)
+**User Experience (UX)**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | The Elements of User Experience: User-Centered Design for the Web and Beyond | Garrett, Jesse James  | 191 | [PDF](https://drive.google.com/file/d/1_9IavNDQWQ9OFXC3vEHEVd8A87Rhljsw/view?usp=drive_link) | 2nd ed. | 2011 | New Riders | 
 | <ul><li>[ ] Read</li></ul> | The User Is Always Right | Mulder, Steve  | 313 | [PDF](https://drive.google.com/file/d/1jDNjL0uj-cqm57uiEyJ0Tu0hsFA-dtT9/view?usp=drive_link) | 1st ed. | 2006 | New Riders | 
 
-Information Architecture
+**Information Architecture**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | Information Architecture for the Web and Beyond | Rosenfeldd, Louis, Peter Morville & Jorge Arango | 485 | [PDF](https://drive.google.com/file/d/1GX5tluSBTXPesJUn2SdJ-R9aBAwT-yzM/view?usp=drive_link) | 4th ed. | 2015 | O'Reilly | 
 | <ul><li>[ ] Read</li></ul> | How to Make Sense of Any Mess: Information Architecture for Everybody | Covert, Abby | 174 | [EPUB](https://drive.google.com/file/d/1KMap5KUQmR1xk6w_sXyHNOPqoVaplKZ5/view?usp=drive_link) |  | 2014 | CreateSpace Independent Publishing Platform | 
 | <ul><li>[ ] Read</li></ul> | A Practical Guide to Information Architecture | Spencer, Donna | 390 | [PDF](https://drive.google.com/file/d/1aAItT88q6jiEEeaGVnFio3zPAoQM_ijo/view?usp=drive_link) |  | 2010 | Five Simple Steps | 
 
-Content Design
+**Content Design**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | The Non-Designer' s Design Book | Williams, Robin | 217 | [PDF](https://drive.google.com/file/d/1xMAKFlQ_8VT1GZ9-YDuk4T88UwGguxBO/view?usp=drive_link) | 3rd ed. | 2008 | Peachpit Press | 
@@ -170,7 +175,7 @@ Content Design
 | <ul><li>[ ] Read</li></ul> | Above the Fold: Understanding the Principles of Successful Web Site Design | Miller, Brian D  | 360 | [PDF](https://drive.google.com/file/d/1quO-xK8LdsGn2jnu8b0pU8NICxDTOND1/view?usp=drive_link) | Revised ed. | 2014 | HOW Books | 
 | <ul><li>[ ] Read</li></ul> | Content Design | Richards, Sarah  | 234 | [EPUB](https://drive.google.com/file/d/1BOUVzkwMdtRxffLii9lyrGk5o-UW--9N/view?usp=drive_link) |  | 2017 | Content Design London | 
 
-Writing
+**Writing**
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | Letting Go of the Words | Redish, GJanice (Ginny)  | 369 | [PDF](https://drive.google.com/file/d/1fvPQLjW8COMmUGcNGKG0nB3FjFtFX2tX/view?usp=drive_link) | 2nd ed. | 2012 | Elsevier, Inc. | 
