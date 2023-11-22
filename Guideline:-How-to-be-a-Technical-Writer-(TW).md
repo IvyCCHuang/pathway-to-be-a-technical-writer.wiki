@@ -4,6 +4,18 @@ _If you are already studying or working in science fields, you may find this gui
 <!-- 目录，内容基本完善后再补充 -->
 # Table of Contents
 1. [Concepts](#Concepts)
+2. [Markup Languages](#Markup-Languages)  
+2.1. [Markdown](#Markdown)  
+2.2. [AsciiDoc](#AsciiDoc)  
+2.3. [reStructuredText](#reStructuredText)  
+3. [Tools](#Tools)  
+3.1. [Text Editing](#Text-Editing)  
+3.2. [Graph Design](#Graph-Design)  
+3.3. [Video Editing](#Video-Editing)  
+4. [Online Resources](#Online-Resources)  
+4.1. [Books](#Books)  
+4.2. [Courses](#Courses)    
+4.3. [Podcasts](#Podcasts)
 
 
 ***
@@ -11,12 +23,22 @@ _If you are already studying or working in science fields, you may find this gui
 
 It is always hard for a novice or an amateur to master the fundamental concepts of an entirely new field. Here is a list to check whether you have mastered these concepts in TW. If not, do fact-check as much as possible. 
 
-- [ ] DITA (Darwin Information Typing Architecture)
-- [ ] markup language
-  - [ ] LML (lightweight markup language)
-  - [ ] XML (Extensible Markup Language)
-  - [ ] HTML (HyperText Markup Language)
-- [ ] CSS (Cascading Style Sheets)
+* General Concepts
+  - [ ] technical writing
+  - [ ] technical communication
+  - [ ] information architecture
+  - [ ] content strategy
+  - [ ] user experience
+  - [ ] style guide
+
+* Technical Concepts
+  - [ ] DITA (Darwin Information Typing Architecture)
+  - [ ] markup language
+    - [ ] LML (lightweight markup language)
+    - [ ] XML (Extensible Markup Language)
+    - [ ] HTML (HyperText Markup Language)
+  - [ ] CSS (Cascading Style Sheets)
+  - [ ] API (Application Programming Interface)
 
 # Markup Languages
 ### Markdown
@@ -47,13 +69,18 @@ For your convenience, any code on this page is written in Markdown.
 - [x] images
 - [x] videos
 
-Go to [Markdown Entry_EN](https://github.com/IvyCCHuang/pathway-to-be-a-technical-writer/wiki/Markdown-Entry_EN) for further instructions. 
+Go to [Markdown Entry_EN](https://github.com/IvyCCHuang/pathway-to-be-a-technical-writer/wiki/Markdown-Entry_EN) for further tips. 
 
 ---
 
 ### AsciiDoc
-### reStructuredText
+I have not learned this LML yet. 
+[Asciidoctor Docs](https://docs.asciidoctor.org/)
 
+### reStructuredText
+I have not learned this LML yet. Just attach two documents in case I need them.
+[reStructuredText](https://docutils.sourceforge.io/rst.html)
+[reStructuredText — Sphinx documentation](https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html)
 
 # Tools
 _Notes: Have an overview of common tools on TW, and choose the easiest one you prefer or the one your (target) company is using._
@@ -67,6 +94,7 @@ _Notes: Have an overview of common tools on TW, and choose the easiest one you p
 ## Video Editing
 <!--table inserted-->
 
+***
 # Online Resources
 
 ## Books
@@ -153,7 +181,7 @@ Writing
 | <ul><li>[ ] Read</li></ul> | The Pyramid Principle: Logical Writing, Thinking and Problem Solving | Minto, Barbara  | 279 | [PDF](https://drive.google.com/file/d/1fZvVXm6WrgkxsVP_kwoks11-plYBK66w/view?usp=drive_link) |  | 2010 | FT Prentice Hall | 
 | <ul><li>[ ] Read</li></ul> | 《金字塔原理大全集》 | Minto, Barbara  | 549 | [PDF](https://drive.google.com/file/d/1K12vPNSVcHWvxJDlYbA6-S3QdycYBxeO/view?usp=drive_link) |  | 2019 | 南海出版公司 | 
 
-
+***
 ## Courses
 
 ### [Udemy] [Coursera]
@@ -225,16 +253,6 @@ Writing
 | <ul><li>[ ] Pending</li></ul> | [英文技术写作进阶课程视频课](https://app5cdnpxha8612.h5.xiaoeknow.com/v1/goods/goods_detail/course_2XYa8Bu2MlTVs9tSRVQLjds9TVK?type=2&share_type=5&share_user_id=u_6551c84f15226_eoiiDehrAy&entry=2&entry_type=2002) | [科多思技术写作中心](https://app5cdnpxha8612.h5.xiaoeknow.com/p/decorate/homepage?share_user_id=u_6551c84f15226_eoiiDehrAy&wework_share_customer_id=u_6551c84f15226_eoiiDehrAy&entry=2&entry_type=2002) | ￥499 |  |  | Intermediate |  | 
 
 
-## Blogs
-
 ## Podcasts
 
-
-# Tips for Starting TW Career
-
-## Preparation & Resume
-### Hard Skills
-### Soft Skills
-
-## Interviews
 
