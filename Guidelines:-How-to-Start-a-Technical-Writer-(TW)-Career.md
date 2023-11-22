@@ -32,6 +32,7 @@ Reminder: Listing the following concepts is not for you to memorize their defini
   - [ ] content strategy
   - [ ] user experience
   - [ ] style guide
+  - [ ] structured writing
 
 * Technical Concepts
   - [ ] DITA (Darwin Information Typing Architecture)
@@ -40,6 +41,7 @@ Reminder: Listing the following concepts is not for you to memorize their defini
     - [ ] XML (Extensible Markup Language)
     - [ ] HTML (HyperText Markup Language)
   - [ ] API (Application Programming Interface)
+  - [ ] SEO (search engine optimization)
   - [ ] CMS (content management system)
   - [ ] VCS (version control system)
   - [ ] CSS (Cascading Style Sheets)
