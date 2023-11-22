@@ -77,12 +77,11 @@ Technical Writing
 | <ul><li>[ ] Read</li></ul> | Developing Quality Technical Information | Hargis, Gretchen, Michelle Carey, Ann Kilty Hernandez, Polly Hughes, Deirdre Longo, Shannon Rouiller & Elizabeth Wilde | 520 | [PDF](https://drive.google.com/file/d/1cbhLsAZwqxH--y3guCSuKEnsqQTft39j/view?usp=drive_link) | 2nd ed. | 2008 | IBM Press | 
 | <ul><li>[ ] Read</li></ul> | Handbook of Technical Writing | Alred, Gerald J., C. T. Brusaw & W. E. Oliu. | 676 | [PDF](https://drive.google.com/file/d/133dqzSCRllwVngwxlD665yBfMWNrxlk-/view?usp=drive_link) | 10th ed. | 2012 | Bedford/ St. Martins | 
 | <ul><li>[ ] Read</li></ul> | Technical Writing 101: A Real-World Guide to Planning and Writing Technical Content | Pringle, Alan S. & Sarah S. O'Keefe. | 328 | [PDF](https://drive.google.com/file/d/1Z9rrf12htMn45kurG4f-0BvgumqVBUXa/view?usp=drive_link) | 3rd ed. | 2009 | Scriptorium Publishing Services, Inc. | 
-| <ul><li>[ ] Read</li></ul> | The Elements of Technical Writing | Blake, Gary  |  | []() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | The Elements of Technical Writing | Blake, Gary & Robert W. Bly | 196 | [PDF](https://drive.google.com/file/d/1GHjDDLXqmCaj0qHvhCVi1MMOShrGGxY5/view?usp=drive_link) | 1st ed. | 1993 | Longman | 
 | <ul><li>[ ] Read</li></ul> | The Insider’s Guide to Technical Writing | Laan, Krista Van  | 368 | [PDF](https://drive.google.com/file/d/1Gh-agn1FgwWW5m00co8bqIO0TaMU6QLk/view?usp=drive_link) | 2nd ed. | 2022 | XML Press | 
 | <ul><li>[ ] Read</li></ul> | Technical Writing Process: The simple, five-step guide that anyone can use to create technical documents such as user guides, manuals, and procedures | Morgan, Kieran  | 252 | [PDF](https://drive.google.com/file/d/1TnDzYEw4pvv03vJ1ErVsAZUDvZr3DCcd/view?usp=drive_link) |  | 2014 | Better On Paper Publications | 
-| <ul><li>[ ] Read</li></ul> | Technical Writing Tips | Johnson, Keith  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | Science and Technical Writing | Rubens, Philip  |  | [PDF](https://drive.google.com/file/d/1VkxaOk_p1O2-sAglAU8AqJ3-vyhs8tX2/view?usp=drive_link) |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | Technical Writing for Success | Smith-Worthington, Darlene & Sue Jefferson |  | [PDF](https://drive.google.com/file/d/1eGVeCt5LiZ1z15s594-PMCBvYEXdN-I0/view?usp=drive_link) | 3rd ed. | 2010 | Mason: South-Western Cengage Learning | 
+| <ul><li>[ ] Read</li></ul> | Science and Technical Writing: A Manual of Style | Rubens, Philip  | 464 | [PDF](https://drive.google.com/file/d/1VkxaOk_p1O2-sAglAU8AqJ3-vyhs8tX2/view?usp=drive_link) | 2nd ed. | 2001 | Routledge | 
+| <ul><li>[ ] Read</li></ul> | Technical Writing for Success | Smith-Worthington, Darlene & Sue Jefferson | 460 | [PDF](https://drive.google.com/file/d/1eGVeCt5LiZ1z15s594-PMCBvYEXdN-I0/view?usp=drive_link) | 3rd ed. | 2011 | South-Western Cengage Learning | 
 | <ul><li>[ ] Read</li></ul> | Writing for Engineers | Emden, Joan Van | 161 | [PDF](https://drive.google.com/file/d/1T2xVf74MO9zC1fwza2FefaOp4rFnz3Z8/view?usp=drive_link) | 3rd ed. | 2005 | PALGRAVE MACMILLAN | 
 | <ul><li>[ ] Read</li></ul> | The Scientist's Guide to Writing: How to Write More Easily and Effectively Throughout your Scientific Career | Heard, Stephen B.  | 317 | [PDF](https://drive.google.com/file/d/1I4eZhj7dgZVAln2GnRHyK7sB1-cTildQ/view?usp=drive_link) |  | 2016 | Princeton University Press | 
 | <ul><li>[ ] Read</li></ul> | Modern Technical Writing: An Introduction to Software Documentation | Etter, Andrew  | 83 | [PDF](https://drive.google.com/file/d/1KnQMTPZV54tUm7ZrPnXAofm_eGejINQ4/view?usp=drive_link) |  | 2016 |  | 
@@ -90,69 +89,69 @@ Technical Writing
 Technical Communication
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | A Strategic Guide to Technical Communication | Graves, Heather  & Roger Graves |  | [PDF](https://drive.google.com/file/d/1BssU-ghrETUr83-3jd8OdxzCU74HPXVS/view?usp=drive_link) | 2nd ed. | 2012 | Broadview Press | 
-| <ul><li>[ ] Read</li></ul> | Practical Strategies for Technical Communication | Markel, Mike |  | [PDF](https://drive.google.com/file/d/1cF8rYyk7ZB4T9OT53pZJhKUcgD49ioRU/view?usp=drive_link) |  | 2022 | Bedford/St. Martin’s | 
+| <ul><li>[ ] Read</li></ul> | A Strategic Guide to Technical Communication | Graves, Heather  & Roger Graves | 328 | [PDF](https://drive.google.com/file/d/1BssU-ghrETUr83-3jd8OdxzCU74HPXVS/view?usp=drive_link) | 2nd ed. | 2012 | Broadview Press | 
+| <ul><li>[ ] Read</li></ul> | Practical Strategies for Technical Communication: A Brief Guide | Markel, Mike & Stuart A. Selber | 1624 | [PDF](https://drive.google.com/file/d/1cF8rYyk7ZB4T9OT53pZJhKUcgD49ioRU/view?usp=drive_link) | 4th ed. | 2022 | Bedford/St. Martin’s | 
 | <ul><li>[ ] Read</li></ul> | Technical Communication | Lannon, John M. & Laura. J. Gurak. | 737 | [PDF](https://drive.google.com/file/d/1dlMx-z1GVHU3e87UiJgm4Zly62U9axRD/view?usp=drive_link) | 15th ed. | 2022 | Pearson | 
-| <ul><li>[ ] Read</li></ul> | Technical  Communication  | Anderson, Paul V.  |  | [PDF, broken]() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | Technical  Communication: A Reader-Centered Approach | Anderson, Paul V.  | 459 | [PDF](https://drive.google.com/file/d/1b0yoj5rp7YPRr2zSnvdgvlDGkSP7Dd7d/view?usp=drive_link) | 9th ed. | 2018 | Cengage Learning | 
 | <ul><li>[ ] Read</li></ul> | The Essentials of Technical Communication | Tebeaux, Elizabeth & Sam Dragga | 390 | [PDF](https://drive.google.com/file/d/1ZSCtRfmeOJIS_9sfv-wQYqDorVNHKe8E/view?usp=drive_link) | 5th ed. | 2021 | Oxford University Press | 
 
 Style Guides
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | Microsoft Manual of Style for Technical Publications  |  |  | [PDF]() |  |  | Microsoft Corporation, Editorial Style Board | 
-| <ul><li>[ ] Read</li></ul> | Read Me First! |  |  | [PDF]() |  |  | Sun Technical Publications | 
-| <ul><li>[ ] Read</li></ul> | The IBM Style Guide | DeRespinis, Francis  |  | [PDF]() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | Microsoft Manual of Style for Technical Publications  | Spilker, Kim  | 463 | [PDF](https://drive.google.com/file/d/1IvDv96-TIfPMoWB3M8HXxQKkqgWxB3Tl/view?usp=drive_link) | 4th ed. | 2012 | Microsoft Corporation | 
+| <ul><li>[ ] Read</li></ul> | Read Me First!: A Style Guide for the Computer Industry | Sun Technical Publications | 381 | [PDF](https://drive.google.com/file/d/1l-cJoDjPTfxw0BZioIzS06YmlYHYa7aM/view?usp=drive_link) | 2nd ed. | 2003 | Prentice Hall PTR | 
+| <ul><li>[ ] Read</li></ul> | The IBM Style Guide: Conventions for Writers and Editors | DeRespinis, Francis, Peter Hayward, Jana Jenkins, Amy Laird, Leslie McDonald & Eric Radzinski | 416 | [PDF](https://drive.google.com/file/d/1ngOKMRd1M7G26qid6pxzwnaNePuBc5Mo/view?usp=drive_link) |  | 2012 | International Business Machines Corporation | 
 
 Structured Writing
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | DITA Best Practices | Bellamy, Laura  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | DITA for Print | White, Leigh W  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | Every Page is Page One | Baker, Mark  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | 《结构化的技术写作与内容管理》 | 刘阳 |  | []() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | DITA Best Practices: A Roadmap for Writing, Editing, and Architecting in DITA | Bellamy, Laura, Michelle Carey & Jenifer Schlotfeldt | 267 | [PDF](https://drive.google.com/file/d/19N9KzP990-A6vq9oNBNCPPuPBiJWSVS5/view?usp=drive_link) |  | 2012 | International Business Machines Corporation | 
+| <ul><li>[ ] Read</li></ul> | DITA for Print: A DITA Open Toolkit Workbook | White, Leigh W. | 526 | [PDF](https://drive.google.com/file/d/1uND3sKq_lV0IkZ3N0Fr2BWbkFXzyrw1M/view?usp=drive_link) |  | 2017 | XML Press | 
+| <ul><li>[ ] Read</li></ul> | Every Page is Page One: Topic-based Writing for Technical Communication and the Web | Baker, Mark  | 292 | [PDF](https://drive.google.com/file/d/1pvXu2yONymWcRnqa3RIUiTk7ss1E9lg3/view?usp=drive_link) | 1st ed. | 2013 | XML Press | 
+| <ul><li>[ ] Read</li></ul> | 《结构化的技术写作与内容管理》 | 刘阳 | 312 | [PDF](https://drive.google.com/file/d/1L3c_njzNHyxq8Q9zMjqt3gSwFAnPYm8j/view?usp=drive_link) |  | 2016 | 同济大学出版社 | 
 
 Technical Translation
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | Technical Translation | Byrne, Jody |  | []() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | Technical Translation: Usability Strategies for Translating Technical Documentation | Byrne, Jody | 292 | [PDF](https://drive.google.com/file/d/1S1z7mIFILW9SfwIDgO0EunIAR23Vgotr/view?usp=drive_link) |  | 2006 | Springer | 
 
 Content Management
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | Information Development | Hackos, JoAnn T.  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | Managing Enterprise Content | Rockley, Ann  |  | []() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | Information Development: Managing Your Documentation Projects, Portfolio, and People | Hackos, JoAnn T.  | 650 | [PDF](https://drive.google.com/file/d/18kRWrZuAOKAstI4rYiV7LrVXWjzjxUy0/view?usp=drive_link) |  | 2007 | Wiley Publishing | 
+| <ul><li>[ ] Read</li></ul> | Managing Enterprise Content: A Unified Content Strategy | Rockley, Ann & Charles Cooper | 388 | [PDF](https://drive.google.com/file/d/1f3NoToatVkH_Y4-SgqTr5Wy6MTXQrNVe/view?usp=drive_link) | 2nd ed. | 2012 | New Riders | 
 
 User Experience (UX)
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | The Elements of User Experience | Garrett, Jesse James  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | The User Is Always Right | Mulde, Steve  |  | [PDF]() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | The Elements of User Experience: User-Centered Design for the Web and Beyond | Garrett, Jesse James  | 191 | [PDF](https://drive.google.com/file/d/1_9IavNDQWQ9OFXC3vEHEVd8A87Rhljsw/view?usp=drive_link) | 2nd ed. | 2011 | New Riders | 
+| <ul><li>[ ] Read</li></ul> | The User Is Always Right | Mulder, Steve  | 313 | [PDF](https://drive.google.com/file/d/1jDNjL0uj-cqm57uiEyJ0Tu0hsFA-dtT9/view?usp=drive_link) | 1st ed. | 2006 | New Riders | 
 
 Information Architecture
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | <ul><li>[ ] Read</li></ul> | Information Architecture for the Web and Beyond | Rosenfeldd, Louis, Peter Morville & Jorge Arango | 485 | [PDF](https://drive.google.com/file/d/1GX5tluSBTXPesJUn2SdJ-R9aBAwT-yzM/view?usp=drive_link) | 4th ed. | 2015 | O'Reilly | 
-| <ul><li>[ ] Read</li></ul> | How to Make Sense of Any Mess: Information Architecture for Everybody | Covert, Abby |  | [EPUB](https://drive.google.com/file/d/1KMap5KUQmR1xk6w_sXyHNOPqoVaplKZ5/view?usp=drive_link) |  | 2014 |  | 
+| <ul><li>[ ] Read</li></ul> | How to Make Sense of Any Mess: Information Architecture for Everybody | Covert, Abby | 174 | [EPUB](https://drive.google.com/file/d/1KMap5KUQmR1xk6w_sXyHNOPqoVaplKZ5/view?usp=drive_link) |  | 2014 | CreateSpace Independent Publishing Platform | 
 | <ul><li>[ ] Read</li></ul> | A Practical Guide to Information Architecture | Spencer, Donna | 390 | [PDF](https://drive.google.com/file/d/1aAItT88q6jiEEeaGVnFio3zPAoQM_ijo/view?usp=drive_link) |  | 2010 | Five Simple Steps | 
 
 Content Design
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | The Non-Designer' s Design Book | Williams, Robin |  | [PDF](https://drive.google.com/file/d/1xMAKFlQ_8VT1GZ9-YDuk4T88UwGguxBO/view?usp=drive_link) | 3rd ed. | 2008 | Peachpit Press | 
-| <ul><li>[ ] Read</li></ul> | The Design of Everyday Things | Norman, Don  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | Above the Fold | Miller, Brian D  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | Content Design | Richards, Sarah  |  | [PDF]() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | The Non-Designer' s Design Book | Williams, Robin | 217 | [PDF](https://drive.google.com/file/d/1xMAKFlQ_8VT1GZ9-YDuk4T88UwGguxBO/view?usp=drive_link) | 3rd ed. | 2008 | Peachpit Press | 
+| <ul><li>[ ] Read</li></ul> | The Design of Everyday Things | Norman, Don  | 368 | [EPUB](https://drive.google.com/file/d/1JwcrgthJym0M8i191pSzxMPSDTpE5We6/view?usp=drive_link) | Revised & Expanded ed. | 2013 | Basic Books | 
+| <ul><li>[ ] Read</li></ul> | Above the Fold: Understanding the Principles of Successful Web Site Design | Miller, Brian D  | 360 | [PDF](https://drive.google.com/file/d/1quO-xK8LdsGn2jnu8b0pU8NICxDTOND1/view?usp=drive_link) | Revised ed. | 2014 | HOW Books | 
+| <ul><li>[ ] Read</li></ul> | Content Design | Richards, Sarah  | 234 | [EPUB](https://drive.google.com/file/d/1BOUVzkwMdtRxffLii9lyrGk5o-UW--9N/view?usp=drive_link) |  | 2017 | Content Design London | 
 
 Writing
 | Status | Books | Authors | Pages | Format | Versions | Year | Publication | 
 | --- | --- | --- | --- | --- | --- | --- | --- | 
-| <ul><li>[ ] Read</li></ul> | Letting Go of the Words | Redish, GJanice (Ginny)  |  | [PDF](https://drive.google.com/file/d/1fvPQLjW8COMmUGcNGKG0nB3FjFtFX2tX/view?usp=drive_link) |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | The Elements of International English Style | Weiss, Edmond H.  |  | [PDF](https://drive.google.com/file/d/17tyfCbbGrsORtiIOMNtLVJtw9fx_T37l/view?usp=drive_link) |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | Style: Lessons in Clarity and Grace | Williams, Joseph M.  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | The Elements of Style | William, Strunk J |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | On Writing Well | Zinsser, William  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | The Pyramid Principle | Minto, Barbara  |  | [PDF]() |  |  |  | 
-| <ul><li>[ ] Read</li></ul> | 《金字塔原理》 | Minto, Barbara  |  | [PDF]() |  |  |  | 
+| <ul><li>[ ] Read</li></ul> | Letting Go of the Words | Redish, GJanice (Ginny)  | 369 | [PDF](https://drive.google.com/file/d/1fvPQLjW8COMmUGcNGKG0nB3FjFtFX2tX/view?usp=drive_link) | 2nd ed. | 2012 | Elsevier, Inc. | 
+| <ul><li>[ ] Read</li></ul> | The Elements of International English Style: A Guide to Writing Correspondence Reports, Technical Documents, Internet Pages for a Global Audience | Weiss, Edmond H.  | 182 | [PDF](https://drive.google.com/file/d/17tyfCbbGrsORtiIOMNtLVJtw9fx_T37l/view?usp=drive_link) |  | 2005 | M.E. Sharpe | 
+| <ul><li>[ ] Read</li></ul> | Style: Lessons in Clarity and Grace | Williams, Joseph M.  |  | [EPUB](https://drive.google.com/file/d/10-gOR9RvuLGyi-G8VWeI4_7Tl72ywrUb/view?usp=drive_link) | 12th ed. | 2016 | Pearson | 
+| <ul><li>[ ] Read</li></ul> | The Elements of Style | William, Strunk J | 77 | [PDF](https://drive.google.com/file/d/1fjzY9vEjT-KZcftIbxnxxx395P0aU4hH/view?usp=drive_link) | Revised ed. | 2011 | The Elements of Style Press | 
+| <ul><li>[ ] Read</li></ul> | On Writing Well | Zinsser, William  | 233 | [PDF](https://drive.google.com/file/d/1-5YIN_7Plyc9GsuEmiohz8MV_8y7uKSE/view?usp=drive_link) | 30th Anniversary ed. | 2006 | Harper Collins | 
+| <ul><li>[ ] Read</li></ul> | The Pyramid Principle: Logical Writing, Thinking and Problem Solving | Minto, Barbara  | 279 | [PDF](https://drive.google.com/file/d/1fZvVXm6WrgkxsVP_kwoks11-plYBK66w/view?usp=drive_link) |  | 2010 | FT Prentice Hall | 
+| <ul><li>[ ] Read</li></ul> | 《金字塔原理大全集》 | Minto, Barbara  | 549 | [PDF](https://drive.google.com/file/d/1K12vPNSVcHWvxJDlYbA6-S3QdycYBxeO/view?usp=drive_link) |  | 2019 | 南海出版公司 | 
 
 
 ## Courses
