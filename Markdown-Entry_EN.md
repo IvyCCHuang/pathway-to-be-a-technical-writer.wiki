@@ -7,53 +7,94 @@
 
 ***
 
-# Headers `# `
+*Notes*: 
+- The icon `❎` means the symbol followed is feasible, but ***NOT*** recommended to use it. 
+- The icon `❌` means the function is not supported in Markdown. 
+
+
+# Headers `# `✅ `=======` `-------`❎
 
 Input: 
 ```markdown
+
 # Header 1
+
 ## Header 2
+
 ### Header 3
+
 #### Header 4
+
+Header 1❎
+======
+
+Header 2❎
+------
+
 ```
+
 Output: 
-  # Header 1
-  ## Header 2
-  ### Header 3
-  #### Header 4
+
+# Header 1
+
+## Header 2
+
+### Header 3
+
+#### Header 4
+
+Header 1❎
+======
+
+Header 2❎
+------
+
 
 ***
 # Text Styles
 
-## 1. Bold `**`
+## 1. Bold `**`✅ `__`❎
 
 ```markdown
 **I will become a technical writing engineer.**
 ```
 **I will become a technical writing engineer.**  
 
-## 2. Italic `_`
+## 2. Italic `*`✅ `_`❎
 
 ```markdown
-_I will become a technical writing engineer._  
+
+I will become a *technical writing engineer*. 
+
+I will become a _technical writing engineer_. ❎
+
 ```
-_I will become a technical writing engineer._  
+I will become a *technical writing engineer*. 
+
+I will become a _technical writing engineer_. ❎
 
 ## 3. Underlined `<u> </u>`
 
 ```markdown
+
 <u>I will become a technical writing engineer.</u>  
+
 ```
+
 <u>I will become a technical writing engineer.</u>  
 
 ## 4. Strikethrough `~`
 
 ```markdown
+
 ~I will not become a technical writing engineer.~  
+
 ```
+
 ~I will not become a technical writing engineer.~  
 
 ## 5. Colors/Fonts/Size ❌
+
 Changing text colors/fonts/size is not supported in Markdown. Refer to HTML or CSS. 
 
 ## 6. Emojis `:`
@@ -370,3 +411,7 @@ Let's go back to [Google][first-link]
 
 # Videos
 
+# Reference
+
+- 毕小朋.了不起的Markdown[M].北京：电子工业出版社，2019.
+    - My Murmuring: The reason I use this book is because it is the only book about Markdown at our local library. And it turns out that it is really recommendable for novices, like me.
