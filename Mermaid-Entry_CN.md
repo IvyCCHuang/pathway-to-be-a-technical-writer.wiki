@@ -2,30 +2,30 @@
 
 flowchart 
 
-1[矩形]
-1A[(圆柱)]
-1B[/平行四边形/]
-1C[\平行四边形\]
-1D[/梯形\]
-1E[\梯形/]
-2(圆角矩形)
-2A((圆形))
-2B([体育场])
-3{菱形}
-3A{{六边形}}
-4>不对称矩形]
+1[rectangle]---
+1A[(cylinder)]---
+1B[/parallelogram/]---
+1C[\parallelogram\]---
+1D[/trapezoid\]---
+1E[\trapezoid/]
+2(round rectangle)---
+2A((round))---
+2B([stadium])
+3{rhombus}---
+3A{{hexagon}}
+4>irregular rectangle]
 
 ```
 
-1[矩形]  
-1A[(圆柱)]  
-1B[/平行四边形/]  
-1C[\平行四边形\]  
-1D[/梯形\]  
-1E[\梯形/]  
-2(圆角矩形)  
-2A((圆形))  
-2B([体育场])  
-3{菱形}  
-3A{{六边形}}  
-4>不对称矩形]  
+1[rectangle]  
+1A[(cylinder)]  
+1B[/parallelogram/]  
+1C[\parallelogram\]  
+1D[/trapezoid\]  
+1E[\trapezoid/]  
+2(round rectangle)  
+2A((round))  
+2B([stadium])  
+3{rhombus}  
+3A{{hexagon}}  
+4>irregular rectangle]  
